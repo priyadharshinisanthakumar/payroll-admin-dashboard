@@ -1,0 +1,90 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background-color: #f5f6f8;
+}
+
+/* TOP BAR */
+.topbar {
+    background: #4f8ef7;
+    color: white;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.topbar input {
+    padding: 5px;
+    width: 200px;
+}
+
+/* MAIN CONTAINER */
+.container {
+    display: flex;
+}
+
+/* SIDEBAR */
+.sidebar {
+    width: 220px;
+    background: white;
+    height: 100vh;
+    padding-top: 20px;
+}
+
+.sidebar a {
+    display: block;
+    padding: 12px;
+    color: #333;
+    text-decoration: none;
+}
+
+.sidebar a:hover,
+.sidebar .active {
+    background: #e7f0ff;
+}
+
+/* CONTENT */
+.content {
+    padding: 20px;
+    flex: 1;
+}
+
+/* PAYROLL CARD */
+.payroll-card {
+    background: white;
+    padding: 20px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+}
+
+.approved {
+    color: green;
+    font-weight: bold;
+}
+
+/* BUTTONS */
+.buttons button {
+    margin-right: 10px;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 4px;
+    color: white;
+}
+
+.run { background: #007bff; }
+.approve { background: #28a745; }
+.report { background: #6c757d; }
+
+/* SUMMARY */
+.summary {
+    display: flex;
+    gap: 20px;
+}
+
+.box {
+    background: white;
+    padding: 15px;
+    border-radius: 6px;
+    width: 200px;
+}
